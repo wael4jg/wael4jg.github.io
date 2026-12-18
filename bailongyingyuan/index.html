@@ -1,0 +1,993 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白龙影院_IMAX巨幕影城_白龙影院排片与会员购票</title>
+<meta name="description" content="白龙影院为城市影迷提供IMAX巨幕影城体验、实时排片查询、会员购票与观影活动资讯，覆盖多厅影城设备、影讯点评与包场服务，打造舒适观影空间。">
+<meta name="keywords" content="白龙影院,IMAX巨幕影城,白龙影院排片,白龙影院会员购票,多厅影城">
+<meta name="theme-color" content="#0e1630">
+<link rel="canonical" href="https://www.bailongcinema.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="白龙影院_IMAX巨幕影城_白龙影院排片与会员购票">
+<meta property="og:description" content="白龙影院提供IMAX巨幕影城体验、实时排片、会员购票与观影活动资讯。">
+<meta property="og:site_name" content="白龙影院">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "白龙影院",
+  "alternateName": "白龙影院 IMAX 巨幕影城",
+  "description": "白龙影院是一家多厅现代影城，提供 IMAX 巨幕厅、杜比全景声厅与激光放映厅，支持在线排片查询与会员购票。",
+  "url": "https://www.bailongcinema.example/",
+  "telephone": "400-880-1234",
+  "priceRange": "¥35-¥128",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "云栖路 18 号白龙广场 5 层",
+    "addressLocality": "杭州",
+    "addressRegion": "浙江",
+    "addressCountry": "CN"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "09:30",
+    "closes": "02:00"
+  },
+  "amenityFeature": [
+    {"@type":"LocationFeatureSpecification","name":"IMAX 巨幕厅","value":true},
+    {"@type":"LocationFeatureSpecification","name":"杜比全景声","value":true},
+    {"@type":"LocationFeatureSpecification","name":"VIP 沙发座","value":true}
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#0e1630;
+  --ink-2:#1b2547;
+  --ink-3:#2c3a63;
+  --brand:#3f6cff;
+  --brand-2:#7aa2ff;
+  --accent:#ffb347;
+  --accent-2:#ff6b6b;
+  --paper:#f4f6fc;
+  --paper-2:#e8ecf8;
+  --text:#1a2138;
+  --muted:#5b6788;
+  --line:#d5dcf0;
+  --white:#ffffff;
+  --radius:18px;
+  --shadow:0 18px 40px -18px rgba(20,32,80,.35);
+  --shadow-sm:0 6px 18px -8px rgba(20,32,80,.28);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:var(--paper);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;letter-spacing:.02em}
+h1,h2,h3{font-weight:800}
+h2{font-size:clamp(1.45rem,2.4vw,2rem)}
+h3{font-size:clamp(1.05rem,1.5vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;border-radius:0 0 10px 0}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* ============ HEADER ============ */
+.site-header{
+  position:sticky;top:0;z-index:120;
+  background:linear-gradient(135deg,rgba(14,22,48,.97),rgba(27,37,71,.94));
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(122,162,255,.22);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:900;font-size:1.28rem;color:#fff;letter-spacing:.06em;white-space:nowrap}
+.logo-mark{
+  width:2.15rem;height:2.15rem;border-radius:12px;flex:none;
+  background:radial-gradient(circle at 30% 25%,var(--brand-2),var(--brand) 55%,#2845b8);
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+  box-shadow:0 0 0 1px rgba(255,255,255,.25), 0 8px 18px -8px var(--brand);
+}
+.logo small{display:block;font-size:.6rem;font-weight:500;color:#a9bbe6;letter-spacing:.22em;line-height:1.2}
+.nav-toggle{
+  margin-left:auto;display:none;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+  color:#fff;padding:.5rem .85rem;border-radius:12px;font-size:.9rem;cursor:pointer;font-weight:600;
+}
+.nav-toggle:active{transform:scale(.96)}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;color:#dbe4ff;font-size:.94rem;font-weight:600;
+  transition:background .22s ease,color .22s ease,transform .22s ease;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(122,162,255,.2);color:#fff;transform:translateY(-1px)}
+.main-nav a.is-active{background:linear-gradient(135deg,var(--brand),#5b86ff);color:#fff;box-shadow:0 8px 18px -10px var(--brand)}
+.header-cta{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.55rem 1.05rem;border-radius:999px;
+  background:linear-gradient(135deg,var(--accent),#ff9b2f);color:#251a00;font-weight:800;font-size:.9rem;
+  box-shadow:0 10px 22px -12px rgba(255,155,47,.9);transition:filter .2s ease,transform .2s ease;
+}
+.header-cta:hover{filter:brightness(1.06);transform:translateY(-1px)}
+
+/* ============ HERO ============ */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 420px at 78% 8%,rgba(63,108,255,.55),transparent 65%),
+    radial-gradient(700px 380px at 8% 90%,rgba(255,107,107,.35),transparent 62%),
+    linear-gradient(160deg,#0a1024,#16204a 55%,#101a3c);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4.2rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.5;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.35rem .85rem;border-radius:999px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(122,162,255,.4);font-size:.82rem;font-weight:700;color:#c8d6ff;
+  letter-spacing:.04em;
+}
+.eyebrow .dot{width:.5rem;height:.5rem;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.22)}
+.hero h1{font-size:clamp(1.85rem,4.4vw,2.95rem);margin:1rem 0 .9rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--accent),#ffd08a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{color:#d3dcf6;font-size:clamp(1rem,1.35vw,1.1rem);max-width:38em}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.8rem 1.5rem;border-radius:999px;font-weight:800;font-size:.95rem;border:1px solid transparent;
+  cursor:pointer;font-family:inherit;transition:transform .2s ease,box-shadow .2s ease,background .2s ease,color .2s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#6d92ff);color:#fff;box-shadow:0 14px 28px -14px var(--brand)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 34px -14px var(--brand)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#e6ecff;border-color:rgba(122,162,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;max-width:520px}
+.hero-stats div{background:rgba(255,255,255,.07);border:1px solid rgba(122,162,255,.3);border-radius:14px;padding:.75rem .9rem}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff;letter-spacing:.02em}
+.hero-stats span{font-size:.78rem;color:#b7c5e8}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(122,162,255,.32);border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow);backdrop-filter:blur(6px);
+}
+.hero-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card-body{padding:1rem 1.1rem 1.15rem}
+.hero-card-body h2{font-size:1.05rem;margin-bottom:.35rem;color:#fff}
+.hero-card-body p{color:#c2cfee;font-size:.88rem;margin-bottom:.7rem}
+.chip-row{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{
+  font-size:.75rem;padding:.22rem .6rem;border-radius:999px;background:rgba(255,255,255,.12);
+  color:#d6e0fb;border:1px solid rgba(255,255,255,.16);font-weight:600;
+}
+
+/* ============ SECTIONS ============ */
+.section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.22em;color:var(--brand);
+  text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{color:var(--ink)}
+.section-head p{color:var(--muted);margin-bottom:0}
+.section-alt{background:linear-gradient(180deg,var(--paper),#eef1fb)}
+
+/* feature cards */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.feature-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.3rem;
+  box-shadow:var(--shadow-sm);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;gap:.35rem;
+}
+.feature-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.feature-icon{
+  width:2.7rem;height:2.7rem;border-radius:14px;display:grid;place-items:center;font-size:1.25rem;
+  background:linear-gradient(135deg,#e5ecff,#d3deff);color:var(--brand);margin-bottom:.4rem;
+}
+.feature-card h3{margin-bottom:.15rem;color:var(--ink)}
+.feature-card p{color:var(--muted);font-size:.92rem;margin-bottom:0}
+
+/* schedule table */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  background:var(--white);border:1px solid var(--line);border-radius:16px;padding:.7rem;margin-bottom:1.2rem;
+  box-shadow:var(--shadow-sm);
+}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1 1 240px;min-width:200px;background:var(--paper-2);border-radius:12px;padding:.45rem .8rem}
+.search-box input{
+  border:0;background:transparent;font-family:inherit;font-size:.92rem;color:var(--text);
+  width:100%;padding:.25rem 0;outline:none;
+}
+.search-box .ico{color:var(--muted);font-size:1rem}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag-btn{
+  font-family:inherit;font-size:.85rem;font-weight:700;padding:.42rem .95rem;border-radius:999px;cursor:pointer;
+  background:var(--paper-2);color:var(--ink-3);border:1px solid transparent;transition:all .2s ease;
+}
+.tag-btn:hover{background:#dfe6fb}
+.tag-btn.is-active{background:linear-gradient(135deg,var(--brand),#6d92ff);color:#fff;box-shadow:0 8px 18px -10px var(--brand)}
+.table-wrap{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm)}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+thead th{
+  text-align:left;padding:.85rem 1rem;background:linear-gradient(135deg,var(--ink-2),var(--ink-3));color:#dfe7ff;
+  font-size:.82rem;letter-spacing:.06em;font-weight:700;
+}
+tbody td{padding:.85rem 1rem;border-top:1px solid var(--line);vertical-align:middle}
+tbody tr{transition:background .2s ease}
+tbody tr:hover{background:#f0f4ff}
+.pill{display:inline-block;font-size:.75rem;font-weight:700;padding:.15rem .55rem;border-radius:6px;background:#e7edff;color:var(--brand)}
+.pill.imax{background:#e6f6ff;color:#0b74b3}
+.pill.dolby{background:#ffeede;color:#b7620a}
+.pill.laser{background:#e7fbe9;color:#1c8a37}
+.muted{color:var(--muted);font-size:.85rem}
+.empty-note{display:none;padding:1.4rem;text-align:center;color:var(--muted);font-size:.92rem}
+.empty-note.show{display:block}
+
+/* movie cards */
+.movie-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.1rem}
+.movie-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease;
+}
+.movie-card:hover{transform:translateY(-7px);box-shadow:var(--shadow)}
+.movie-poster{position:relative;overflow:hidden;background:var(--ink-2)}
+.movie-poster img{aspect-ratio:3/4;object-fit:cover;width:100%;transition:transform .5s ease}
+.movie-card:hover .movie-poster img{transform:scale(1.06)}
+.score{
+  position:absolute;top:.7rem;right:.7rem;background:rgba(14,22,48,.82);color:var(--accent);
+  font-weight:800;font-size:.82rem;padding:.2rem .6rem;border-radius:10px;backdrop-filter:blur(4px);
+  border:1px solid rgba(255,179,71,.4);
+}
+.movie-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.movie-body h3{margin-bottom:.3rem;color:var(--ink)}
+.movie-meta{font-size:.8rem;color:var(--muted);margin-bottom:.55rem}
+.movie-body p{font-size:.9rem;color:var(--muted);margin-bottom:.9rem;flex:1}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto}
+.act-btn{
+  font-family:inherit;font-size:.82rem;font-weight:700;padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+  border:1px solid var(--line);background:var(--paper);color:var(--ink-3);display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .2s ease;
+}
+.act-btn:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px)}
+.act-btn.liked{background:#ffe8ea;border-color:#ffb7bd;color:#d6374a}
+.act-btn.saved{background:#e9f0ff;border-color:var(--brand-2);color:var(--brand)}
+
+/* experience / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.split-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split-img img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;margin-bottom:.6rem;color:var(--muted);font-size:.94rem}
+.checklist .tick{
+  flex:none;width:1.35rem;height:1.35rem;border-radius:50%;background:#e6eeff;color:var(--brand);
+  display:grid;place-items:center;font-size:.75rem;font-weight:900;margin-top:.15rem;
+}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px dashed var(--line)}
+.timeline li{position:relative;margin-bottom:1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-2.02rem;top:.42rem;width:.8rem;height:.8rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px rgba(63,108,255,.16);
+}
+.timeline h3{font-size:1rem;margin-bottom:.15rem;color:var(--ink)}
+.timeline time{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.04em}
+.timeline p{font-size:.9rem;color:var(--muted);margin-bottom:0}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.faq-q{
+  width:100%;text-align:left;font-family:inherit;font-size:.98rem;font-weight:700;color:var(--ink);
+  background:transparent;border:0;padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;transition:background .2s ease;
+}
+.faq-q:hover{background:#f2f5ff}
+.faq-q .arrow{transition:transform .28s ease;color:var(--brand);font-size:.85rem;flex:none}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--muted);font-size:.92rem}
+.faq-item.open .faq-a{max-height:340px}
+.faq-a .inner{padding:0 1.1rem 1.1rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#101a3c,#1f2d5c 55%,#12224d);color:#fff;border-radius:26px;
+  padding:clamp(1.8rem,4vw,3rem);text-align:center;box-shadow:var(--shadow);position:relative;overflow:hidden;
+}
+.cta-band::before{
+  content:"";position:absolute;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(63,108,255,.5),transparent 68%);top:-180px;right:-120px;
+}
+.cta-band h2{color:#fff;position:relative}
+.cta-band p{color:#c5d1ef;max-width:56ch;margin-inline:auto;position:relative}
+.cta-band .btn{position:relative}
+.cta-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-top:1.3rem}
+
+/* footer */
+.site-footer{background:#0b1226;color:#a9b6d6;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#e8edff;font-size:.95rem;letter-spacing:.08em;margin-bottom:.8rem}
+.site-footer p{font-size:.88rem;color:#93a1c4}
+.footer-links li{margin-bottom:.45rem}
+.footer-links a{font-size:.88rem;color:#9fadd0;transition:color .2s ease}
+.footer-links a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(122,162,255,.18);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7d8bad;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#6d92ff);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 12px 26px -10px var(--brand);opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:opacity .3s ease,transform .3s ease;z-index:130;display:grid;place-items:center;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,18px);z-index:200;
+  background:rgba(14,22,48,.94);color:#fff;padding:.7rem 1.25rem;border-radius:999px;font-size:.88rem;
+  font-weight:600;opacity:0;pointer-events:none;transition:opacity .3s ease,transform .3s ease;
+  border:1px solid rgba(122,162,255,.4);box-shadow:0 16px 34px -14px rgba(0,0,0,.6);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{max-width:560px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    flex:1 1 100%;margin-left:0;max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;gap:.25rem;padding:.5rem 0 .8rem;border-top:1px solid rgba(122,162,255,.22)}
+  .main-nav a{padding:.65rem .8rem;font-size:.95rem}
+  .header-cta{order:3;width:100%;justify-content:center;margin-bottom:.4rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  table{font-size:.85rem}
+  thead th:nth-child(4),tbody td:nth-child(4){display:none}
+  .filter-bar{padding:.6rem}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .btn{width:100%}
+  .hero-actions{flex-direction:column}
+  .card-actions{flex-wrap:wrap}
+  thead th:nth-child(3),tbody td:nth-child(3){display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="白龙影院首页">
+      <span class="logo-mark" aria-hidden="true">白</span>
+      <span>白龙影院<small>IMAX CINEMA</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="is-active">影城概览</a></li>
+        <li><a href="#halls">影厅配置</a></li>
+        <li><a href="#schedule">今日排片</a></li>
+        <li><a href="#movies">热映推荐</a></li>
+        <li><a href="#news">影讯动态</a></li>
+        <li><a href="#faq">观影问答</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#schedule">立即选座</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>今日 09:30 起放映 · 夜场延至凌晨 02:00</span>
+        <h1 id="heroTitle">白龙影院：把每一帧光与声都还给银幕的<em>IMAX 巨幕影城</em></h1>
+        <p class="lead">白龙影院是一家坐落于城市核心商圈的多厅现代影城，设有 IMAX 巨幕厅、杜比全景声厅与激光放映厅。我们相信观影不只是一张票，而是一次完整的感官进入——从踏入大堂的那一秒起，到片尾字幕滚动结束，白龙影院都希望你沉浸在故事里，而不是分心在环境里。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#schedule">查看白龙影院排片</a>
+          <a class="btn btn-ghost" href="#halls">了解影厅配置</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>9 个影厅</b><span>含 1 个 IMAX 巨幕厅</span></div>
+          <div><b>1,860 座</b><span>最大厅可容纳 320 人</span></div>
+          <div><b>4K 激光</b><span>全厅激光放映升级</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="白龙影院IMAX巨幕影厅内观众面向大银幕的观影场景" width="1000" height="625" loading="eager" decoding="async">
+        <figcaption class="hero-card-body">
+          <h2>周六夜场特别放映</h2>
+          <p>每周六 21:30，白龙影院 IMAX 巨幕厅加开「原声精选场」，保留中英双字幕放映，为影迷留足品味对白的空间。</p>
+          <div class="chip-row">
+            <span class="chip">原声放映</span>
+            <span class="chip">中英双字幕</span>
+            <span class="chip">会员优先</span>
+            <span class="chip">预留 15% 现场票</span>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">About Bailong Cinema</span>
+        <h2 id="aboutTitle">白龙影院为什么值得成为你的固定观影去处</h2>
+        <p>从选座到下映，白龙影院把注意力放在那些影响观影体验的细节上：银幕亮度是否均匀、座椅是否遮挡视线、厅内混响是否准确、散场通道是否顺畅。这些不容易被写进宣传册的部分，恰恰是我们投入最多的地方。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <span class="feature-icon" aria-hidden="true">◎</span>
+          <h3>IMAX 巨幕的沉浸尺度</h3>
+          <p>白龙影院 IMAX 巨幕厅拥有超大宽幅银幕与专属调音配置，画面从边缘到中心保持一致亮度，动作场面的纵向纵深被完整还原。</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-icon" aria-hidden="true">♪</span>
+          <h3>杜比全景声的方位感</h3>
+          <p>全景声厅在棚顶与侧墙布置多组扬声器，雨滴、脚步与乐器不再被"压平"在银幕前方，声音有明确的高度和移动路径。</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-icon" aria-hidden="true">▤</span>
+          <h3>阶梯视距与宽扶手座椅</h3>
+          <p>所有影厅采用大落差阶梯排布，前排不挡后排字幕视角；座椅配宽扶手与杯托，中排黄金座区在选座图上单独标注。</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-icon" aria-hidden="true">◑</span>
+          <h3>低亮度导视与柔和过道灯</h3>
+          <p>白龙影院将厅内过道灯调至不干扰银幕的亮度区间，晚入场观众由引导员以小灯带位，避免光污染打断你正在看的镜头。</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-icon" aria-hidden="true">⏱</span>
+          <h3>场次衔接与快速入场</h3>
+          <p>高峰时段开放扫码快速通道，电子取票码直接通过闸机，进场从检票到落座通常不超过两分钟，散场也分厅分流。</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-icon" aria-hidden="true">✦</span>
+          <h3>会员购票与积分体系</h3>
+          <p>白龙影院会员购票享有固定折扣与线上优先选座权，每张票实时累积积分，积分可兑换卖品、指定场次或包场券。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="halls" aria-labelledby="hallsTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">Halls &amp; Equipment</span>
+        <h2 id="hallsTitle">九厅配置一览：白龙影院各影厅的音画定位</h2>
+        <p>不同题材适合不同厅型。白龙影院建议按影片类型选厅：动作与视效大片优先 IMAX 巨幕厅，音乐与纪录类选全景声厅，剧情长片则在激光厅能获得更细腻的暗部层次。</p>
+      </div>
+      <div class="split">
+        <div class="split-img reveal">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1000&q=70" alt="白龙影院放映厅内的观众座椅与银幕灯光" width="1000" height="750" loading="lazy" decoding="async">
+        </div>
+        <div class="reveal">
+          <h3>按内容选厅，比按价格选厅更重要</h3>
+          <p>白龙影院的九个影厅并非简单复制：巨幕厅解决的是画面尺度，全景声厅解决的是声音空间，激光厅解决的是画质纯度与持久亮度。观众不必追求最大厅，而是要找到与影片匹配的那一个。</p>
+          <ul class="checklist">
+            <li><span class="tick" aria-hidden="true">✓</span><span><strong>IMAX 巨幕厅</strong>：320 座，宽幅银幕，适合视效大片与全景式调度影片。</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><strong>杜比全景声厅</strong>：198 座，多声道环绕，适合音乐主题、灾难与悬疑片。</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><strong>4K 激光厅</strong>：142 座，暗场细节更稳，适合剧情片与文艺片。</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><strong>VIP 沙发厅</strong>：68 座，可调节躺椅与独立边几，适合情侣与小型包场。</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><strong>亲子舒适厅</strong>：120 座，降低音量峰值，过道宽度加大，便于儿童进出。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="schedule" aria-labelledby="scheduleTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">Today's Schedule</span>
+        <h2 id="scheduleTitle">白龙影院排片查询：按片名与厅型实时筛选</h2>
+        <p>下方为白龙影院当日放映安排，可用右侧标签按厅型筛选，也可直接搜索片名。排片以影城当日公告为准，节假日与首映日会增开深夜场，建议提前线上锁座。</p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <div class="search-box">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索片名</label>
+          <input id="searchInput" type="search" placeholder="输入片名搜索，如「长安」" autocomplete="off">
+        </div>
+        <div class="tags" role="group" aria-label="按影厅类型筛选">
+          <button class="tag-btn is-active" data-hall="all" type="button">全部</button>
+          <button class="tag-btn" data-hall="imax" type="button">IMAX 巨幕</button>
+          <button class="tag-btn" data-hall="dolby" type="button">全景声</button>
+          <button class="tag-btn" data-hall="laser" type="button">激光厅</button>
+        </div>
+      </div>
+
+      <div class="table-wrap reveal">
+        <table>
+          <caption style="position:absolute;left:-9999px">白龙影院当日排片表</caption>
+          <thead>
+            <tr>
+              <th scope="col">开场时间</th>
+              <th scope="col">影片</th>
+              <th scope="col">影厅</th>
+              <th scope="col">票价</th>
+              <th scope="col">余票</th>
+            </tr>
+          </thead>
+          <tbody id="scheduleBody">
+            <tr data-hall="imax" data-title="星海回声">
+              <td>10:20</td><td><strong>星海回声</strong></td><td><span class="pill imax">IMAX 巨幕厅</span></td><td>¥88</td><td class="muted">充裕</td>
+            </tr>
+            <tr data-hall="laser" data-title="长安旧梦">
+              <td>11:05</td><td><strong>长安旧梦</strong></td><td><span class="pill laser">4K 激光厅</span></td><td>¥42</td><td class="muted">充裕</td>
+            </tr>
+            <tr data-hall="dolby" data-title="无声雨巷">
+              <td>12:40</td><td><strong>无声雨巷</strong></td><td><span class="pill dolby">杜比全景声厅</span></td><td>¥58</td><td class="muted">紧张</td>
+            </tr>
+            <tr data-hall="imax" data-title="铁轨之下">
+              <td>14:10</td><td><strong>铁轨之下</strong></td><td><span class="pill imax">IMAX 巨幕厅</span></td><td>¥92</td><td class="muted">紧张</td>
+            </tr>
+            <tr data-hall="laser" data-title="风起北岸">
+              <td>15:30</td><td><strong>风起北岸</strong></td><td><span class="pill laser">4K 激光厅</span></td><td>¥42</td><td class="muted">充裕</td>
+            </tr>
+            <tr data-hall="dolby" data-title="星海回声">
+              <td>17:00</td><td><strong>星海回声</strong></td><td><span class="pill dolby">杜比全景声厅</span></td><td>¥62</td><td class="muted">充裕</td>
+            </tr>
+            <tr data-hall="imax" data-title="长安旧梦">
+              <td>19:15</td><td><strong>长安旧梦</strong></td><td><span class="pill imax">IMAX 巨幕厅</span></td><td>¥86</td><td class="muted">紧张</td>
+            </tr>
+            <tr data-hall="dolby" data-title="铁轨之下">
+              <td>20:45</td><td><strong>铁轨之下</strong></td><td><span class="pill dolby">杜比全景声厅</span></td><td>¥66</td><td class="muted">可选</td>
+            </tr>
+            <tr data-hall="laser" data-title="无声雨巷">
+              <td>21:30</td><td><strong>无声雨巷</strong></td><td><span class="pill laser">4K 激光厅</span></td><td>¥45</td><td class="muted">可选</td>
+            </tr>
+            <tr data-hall="imax" data-title="风起北岸">
+              <td>22:50</td><td><strong>风起北岸</strong></td><td><span class="pill imax">IMAX 巨幕厅</span></td><td>¥80</td><td class="muted">可选</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="empty-note" id="emptyNote">没有找到匹配的场次，换个片名试试，或选择「全部」查看白龙影院完整排片。</p>
+      </div>
+      <p class="muted" style="margin-top:.9rem">排片整理时间：2026 年 12 月 3 日。白龙影院保留因设备检修调整场次的权利，调整信息会在购票页同步更新。</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="movies" aria-labelledby="moviesTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">Now Showing</span>
+        <h2 id="moviesTitle">白龙影院热映推荐：本周值得走进影厅的五部影片</h2>
+        <p>影评来自白龙影院观影小组的日常记录，评分基于影厅实际观看体验。点击卡片上的按钮可以收藏影片或为它点赞，方便你在购票前快速回想自己的选择。</p>
+      </div>
+      <div class="movie-grid">
+        <article class="movie-card reveal">
+          <div class="movie-poster">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="白龙影院热映科幻片星海回声的电影感画面" width="600" height="800" loading="lazy" decoding="async">
+            <span class="score">8.7</span>
+          </div>
+          <div class="movie-body">
+            <h3>星海回声</h3>
+            <p class="movie-meta">科幻 / 冒险 · 142 分钟 · 建议 IMAX 巨幕厅</p>
+            <p>以深空信号为线索的硬核科幻，第三幕的舰体坠落长镜头在巨幕上极具压迫感。白龙影院建议选择 8 排至 12 排居中位置，纵深关系最完整。</p>
+            <div class="card-actions">
+              <button class="act-btn js-like" type="button" data-count="126" aria-label="为星海回声点赞">👍 喜欢 <span class="num">126</span></button>
+              <button class="act-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card reveal">
+          <div class="movie-poster">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="白龙影院古装剧情片长安旧梦的宣传画面" width="600" height="800" loading="lazy" decoding="async">
+            <span class="score">8.2</span>
+          </div>
+          <div class="movie-body">
+            <h3>长安旧梦</h3>
+            <p class="movie-meta">历史 / 剧情 · 128 分钟 · 建议 4K 激光厅</p>
+            <p>以一座城的变迁串起两代人的选择，画面大量使用自然光与烟雾层次，激光厅的暗部细节能让灯笼与夜色分离得更清楚。</p>
+            <div class="card-actions">
+              <button class="act-btn js-like" type="button" data-count="84" aria-label="为长安旧梦点赞">👍 喜欢 <span class="num">84</span></button>
+              <button class="act-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card reveal">
+          <div class="movie-poster">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=600&q=70" alt="白龙影院悬疑片无声雨巷的雨夜氛围画面" width="600" height="800" loading="lazy" decoding="async">
+            <span class="score">8.9</span>
+          </div>
+          <div class="movie-body">
+            <h3>无声雨巷</h3>
+            <p class="movie-meta">悬疑 / 犯罪 · 116 分钟 · 建议杜比全景声厅</p>
+            <p>几乎全靠环境声推进剧情，雨声的远近与脚步的回响承担了大量叙事功能。全景声厅是这部影片最贴近创作意图的呈现方式。</p>
+            <div class="card-actions">
+              <button class="act-btn js-like" type="button" data-count="203" aria-label="为无声雨巷点赞">👍 喜欢 <span class="num">203</span></button>
+              <button class="act-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card reveal">
+          <div class="movie-poster">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=70" alt="白龙影院动作片铁轨之下的列车追逐场面" width="600" height="800" loading="lazy" decoding="async">
+            <span class="score">8.4</span>
+          </div>
+          <div class="movie-body">
+            <h3>铁轨之下</h3>
+            <p class="movie-meta">动作 / 惊悚 · 134 分钟 · 建议 IMAX 巨幕厅</p>
+            <p>片中三段列车追逐戏拍摄角度大胆，横向构图在巨幕厅能完整铺满视野，剪接节奏快，适合喜欢高密度动作场面的观众。</p>
+            <div class="card-actions">
+              <button class="act-btn js-like" type="button" data-count="157" aria-label="为铁轨之下点赞">👍 喜欢 <span class="num">157</span></button>
+              <button class="act-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card reveal">
+          <div class="movie-poster">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="白龙影院剧情片风起北岸的海岸风景画面" width="600" height="800" loading="lazy" decoding="async">
+            <span class="score">8.1</span>
+          </div>
+          <div class="movie-body">
+            <h3>风起北岸</h3>
+            <p class="movie-meta">剧情 / 家庭 · 108 分钟 · 建议 IMAX 巨幕厅</p>
+            <p>节奏舒缓的家庭叙事，海岸线与季风的空镜占比很高，巨幕厅能让环境气质成为角色的一部分，适合周末白天场次。</p>
+            <div class="card-actions">
+              <button class="act-btn js-like" type="button" data-count="96" aria-label="为风起北岸点赞">👍 喜欢 <span class="num">96</span></button>
+              <button class="act-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">Cinema Journal</span>
+        <h2 id="newsTitle">白龙影院影讯动态与活动安排</h2>
+        <p>影城的日常除了放片，还有很多与观众相关的小事。以下记录白龙影院近期的设备升级、专场放映与观影活动安排，供你计划下一次到店时间。</p>
+      </div>
+      <ul class="timeline">
+        <li class="reveal">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>IMAX 巨幕厅完成年度校准</h3>
+          <p>白龙影院对巨幕厅的银幕亮度均匀度、投影几何与环绕声相位进行了年度校准，画面边缘暗角问题得到进一步改善，本周起夜场放映全部启用新参数。</p>
+        </li>
+        <li class="reveal">
+          <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+          <h3>「影像与声音」主题月启动</h3>
+          <p>为期四周的主题放映聚焦声音设计，每周日 14:00 在杜比全景声厅安排一场映后交流，由白龙影院观影小组与本地声音创作者共同参与，会员可免费预约。</p>
+        </li>
+        <li class="reveal">
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>会员积分兑换通道升级</h3>
+          <p>白龙影院会员系统完成积分模块升级，线上购票后积分实时到账，可在卖品区与指定场次直接抵扣，历史积分同步迁移，无需重新绑定。</p>
+        </li>
+        <li class="reveal">
+          <time datetime="2026-11-03">2026 年 11 月 3 日</time>
+          <h3>亲子舒适厅重排座椅动线</h3>
+          <p>亲子舒适厅调整了过道与座椅间距，取消了靠近过道的两个座位用于放置婴儿车停放位，同时降低了部分高频段音量上限，减少对儿童的听觉刺激。</p>
+        </li>
+        <li class="reveal">
+          <time datetime="2026-10-20">2026 年 10 月 20 日</time>
+          <h3>夜场散场分流方案试行</h3>
+          <p>为缓解凌晨散场时段大堂拥堵，白龙影院对 IMAX 巨幕厅与全景声厅实行分批散场，并在电梯口设置分厅指示牌，整体出场时间缩短约四成。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">观影问答：关于白龙影院的常见问题</h2>
+        <p>整理了观众最常询问的几类问题，涵盖购票、选座、退改与包场。点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">白龙影院会员购票有什么实际优惠？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><div class="inner">白龙影院会员购票在全渠道票价基础上享有固定折扣，IMAX 巨幕厅与全景声厅的折扣幅度略低于普通厅，但可优先锁定黄金座区。此外每张票累积积分，积分可用于兑换卖品、指定场次票券以及包场抵扣。会员还可提前一天参与新片预售选座。</div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">IMAX 巨幕厅的最佳座位怎么选？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><div class="inner">在白龙影院 IMAX 巨幕厅，推荐选择第 8 排至第 12 排的中间区域。这个区间既能保证银幕完全覆盖视野边缘，又不会因距离过近而感到头部需要转动。如果观看动作或悬疑类影片，可再向前一排，增强压迫感；观看宽画幅风景影片则建议向后一排。</div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">影片开场后迟到还能入场吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><div class="inner">可以。白龙影院会在开场后保留临时入场通道，引导员将以小灯带位并安排就近空座，待影片段落转场时再协助你回到原座位。为避免干扰他人，开场后十五分钟内不开放大声询问，建议提前十分钟到达影城。</div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">可以包场或举办企业观影活动吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><div class="inner">白龙影院支持整厅包场与半厅包场，VIP 沙发厅与亲子舒适厅最适合团队活动。包场可自定义开场时间、在映前播放自有内容，并可选配茶歇与签到区。建议提前七至十五个工作日沟通，节假日档期需更早预约。</div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">影城内可以携带外食吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><div class="inner">白龙影院允许携带无强烈气味、无脆响包装的食品入场，例如独立包装的饼干与软饮。为保持影厅环境与设备安全，不建议携带气味浓烈的食物、带壳类零食及易洒漏的饮品。影城卖品区提供爆米花、饮品与简餐。</div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">如何获取白龙影院最新排片与活动信息？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><div class="inner">白龙影院排片每日下午更新次日安排，可在本页排片区查询，也可通过影城官方渠道获取场次变更提醒。主题活动通常在每月中旬公布，会员会收到单独通知。若遇临时设备检修导致场次调整，我们会同步在购票页与现场公告栏说明。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band reveal">
+        <h2 id="ctaTitle">下一场，就在白龙影院</h2>
+        <p>无论你是想在大银幕前完成一次完整的沉浸，还是只想在周末找两小时安静落幕，白龙影院都备好了座位、灯光与合适的声音。选一个场次，把它写进你的日程。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#schedule">查看今日排片</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">复制本页链接分享</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>白龙影院</h3>
+        <p>白龙影院是一家拥有 IMAX 巨幕厅与杜比全景声厅的多厅影城，长期为城市观众提供稳定的放映品质与细致的观影服务。欢迎影迷常来，也欢迎第一次走进影厅的你。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-links">
+          <li><a href="#about">影城概览</a></li>
+          <li><a href="#halls">影厅配置</a></li>
+          <li><a href="#schedule">今日排片</a></li>
+          <li><a href="#movies">热映推荐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观影服务</h3>
+        <ul class="footer-links">
+          <li><a href="#faq">会员购票说明</a></li>
+          <li><a href="#faq">选座建议</a></li>
+          <li><a href="#faq">包场与团体观影</a></li>
+          <li><a href="#news">影讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>到店信息</h3>
+        <p>云栖路 18 号白龙广场 5 层<br>营业时间 09:30 — 次日 02:00<br>服务热线 400-880-1234</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 白龙影院 · 本页内容整理于 2026 年 12 月 3 日</span>
+      <span>白龙影院排片与影讯以影城当日公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if (navToggle && mainNav) {
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', String(open));
+      navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+    });
+    mainNav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 排片筛选 + 搜索 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var rows = Array.prototype.slice.call(document.querySelectorAll('#scheduleBody tr'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeHall = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    rows.forEach(function(tr){
+      var hall = tr.getAttribute('data-hall');
+      var title = (tr.getAttribute('data-title') || '').toLowerCase();
+      var okHall = (activeHall === 'all') || (hall === activeHall);
+      var okKw = (!kw) || title.indexOf(kw) !== -1;
+      var show = okHall && okKw;
+      tr.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    if (emptyNote) emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      activeHall = btn.getAttribute('data-hall');
+      applyFilter();
+    });
+  });
+
+  if (searchInput) {
+    var debounce = null;
+    searchInput.addEventListener('input', function(){
+      clearTimeout(debounce);
+      debounce = setTimeout(applyFilter, 120);
+    });
+    searchInput.addEventListener('keydown', function(e){
+      if (e.key === 'Escape') { searchInput.value = ''; applyFilter(); }
+    });
+  }
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      if (liked) {
+        numEl.textContent = base + 1;
+        btn.setAttribute('aria-pressed','true');
+        showToast('已为这部影片点赞');
+      } else {
+        numEl.textContent = base;
+        btn.setAttribute('aria-pressed','false');
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  /* ---------- 收藏切换 ---------- */
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', String(saved));
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已从收藏夹移除');
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  if (shareBtn) {
+    shareBtn.addEventListener('click', function(){
+      var url = location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，快分享给影伴');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast('链接已复制，快分享给影伴');
+        } catch (err) {
+          showToast('复制失败，请手动复制地址栏链接');
+        }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  if (toTop) {
+    var onScroll = function(){
+      if (window.scrollY > 480) toTop.classList.add('show');
+      else toTop.classList.remove('show');
+    };
+    window.addEventListener('scroll', onScroll, { passive:true });
+    onScroll();
+    toTop.addEventListener('click', function(){
+      window.scrollTo({ top:0, behavior:'smooth' });
+    });
+  }
+
+  /* ---------- 滚动显现 ---------- */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) {
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold:0.12, rootMargin:'0px 0px -40px 0px' });
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  if ('IntersectionObserver' in window && sections.length) {
+    var spy = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) {
+          var id = en.target.getAttribute('id');
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, { threshold:0.3 });
+    sections.forEach(function(s){ spy.observe(s); });
+  }
+})();
+</script>
+</body>
+  </html>
